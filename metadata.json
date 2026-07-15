@@ -1,0 +1,6 @@
+{
+  "name": "إدارة أعمال سارة الحاج",
+  "description": "تطبيق إدارة أعمال سارة الحاج المتكامل لإدارة الأطراف والطلبات والمنتجات والحسابات والمدفوعات والشحنات والفرز والتسليم في اليمن",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
